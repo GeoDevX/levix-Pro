@@ -1,0 +1,6 @@
+{
+  "name": "LEVIX",
+  "description": "High-Performance animated startup with surveying & leveling budget management, formulas, advanced calculator, and unit converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
